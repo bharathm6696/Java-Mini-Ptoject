@@ -21,26 +21,53 @@ export const questions: Question[] = [
   // Science
   { id: 'q1', category: 'science', difficulty: 'Easy', type: 'mcq', questionText: 'What is the chemical symbol for water?', options: ['O2', 'H2O', 'CO2', 'NaCl'], correctOptionIndex: 1 },
   { id: 'q2', category: 'science', difficulty: 'Easy', type: 'true-false', questionText: 'The Earth is flat.', options: ['True', 'False'], correctOptionIndex: 1 },
+  { id: 'q15', category: 'science', difficulty: 'Easy', type: 'mcq', questionText: 'What is the largest planet in our solar system?', options: ['Earth', 'Mars', 'Jupiter', 'Saturn'], correctOptionIndex: 2 },
+  { id: 'q16', category: 'science', difficulty: 'Easy', type: 'mcq', questionText: 'What force pulls objects towards the center of the Earth?', options: ['Magnetism', 'Gravity', 'Friction', 'Tension'], correctOptionIndex: 1 },
+  { id: 'q17', category: 'science', difficulty: 'Easy', type: 'true-false', questionText: 'An insect has 6 legs.', options: ['True', 'False'], correctOptionIndex: 0 },
   { id: 'q3', category: 'science', difficulty: 'Medium', type: 'mcq', questionText: 'Which planet is known as the Red Planet?', options: ['Earth', 'Mars', 'Jupiter', 'Venus'], correctOptionIndex: 1 },
+  { id: 'q18', category: 'science', difficulty: 'Medium', type: 'mcq', questionText: 'What is the powerhouse of the cell?', options: ['Nucleus', 'Ribosome', 'Mitochondrion', 'Cell Wall'], correctOptionIndex: 2 },
+  { id: 'q19', category: 'science', difficulty: 'Medium', type: 'true-false', questionText: 'Photosynthesis is the process plants use to make their food.', options: ['True', 'False'], correctOptionIndex: 0 },
   { id: 'q4', category: 'science', difficulty: 'Hard', type: 'mcq', questionText: 'What is the speed of light?', options: ['300,000 km/s', '150,000 km/s', '500,000 km/s', '1,000,000 km/s'], correctOptionIndex: 0 },
+  { id: 'q20', category: 'science', difficulty: 'Hard', type: 'mcq', questionText: 'What is the most abundant gas in the Earth\'s atmosphere?', options: ['Oxygen', 'Hydrogen', 'Nitrogen', 'Carbon Dioxide'], correctOptionIndex: 2 },
+  { id: 'q21', category: 'science', difficulty: 'Hard', type: 'mcq', questionText: 'Who developed the theory of relativity?', options: ['Isaac Newton', 'Galileo Galilei', 'Albert Einstein', 'Stephen Hawking'], correctOptionIndex: 2 },
 
   // History
   { id: 'q5', category: 'history', difficulty: 'Easy', type: 'mcq', questionText: 'Who was the first President of the United States?', options: ['Abraham Lincoln', 'Thomas Jefferson', 'George Washington', 'John Adams'], correctOptionIndex: 2 },
+  { id: 'q22', category: 'history', difficulty: 'Easy', type: 'mcq', questionText: 'Which ancient civilization built the pyramids?', options: ['Greeks', 'Romans', 'Egyptians', 'Mayans'], correctOptionIndex: 2 },
   { id: 'q6', category: 'history', difficulty: 'Medium', type: 'true-false', questionText: 'The Titanic sank in 1912.', options: ['True', 'False'], correctOptionIndex: 0 },
+  { id: 'q23', category: 'history', difficulty: 'Medium', type: 'mcq', questionText: 'Who discovered America in 1492?', options: ['Ferdinand Magellan', 'Christopher Columbus', 'Vasco da Gama', 'Marco Polo'], correctOptionIndex: 1 },
   { id: 'q7', category: 'history', difficulty: 'Hard', type: 'mcq', questionText: 'In which year did World War II end?', options: ['1943', '1944', '1945', '1946'], correctOptionIndex: 2 },
+  { id: 'q24', category: 'history', difficulty: 'Hard', type: 'mcq', questionText: 'The Renaissance began in which country?', options: ['France', 'Spain', 'Italy', 'England'], correctOptionIndex: 2 },
   
   // Sports
   { id: 'q8', category: 'sports', difficulty: 'Easy', type: 'true-false', questionText: 'A standard soccer ball has 32 panels.', options: ['True', 'False'], correctOptionIndex: 0 },
+  { id: 'q25', category: 'sports', difficulty: 'Easy', type: 'mcq', questionText: 'How many players are on a basketball team on the court?', options: ['5', '6', '7', '11'], correctOptionIndex: 0 },
   { id: 'q9', category: 'sports', difficulty: 'Medium', type: 'mcq', questionText: 'Which country won the first ever FIFA World Cup in 1930?', options: ['Brazil', 'Argentina', 'Uruguay', 'Italy'], correctOptionIndex: 2 },
+  { id: 'q26', category: 'sports', difficulty: 'Medium', type: 'mcq', questionText: 'In which sport would you perform a slam dunk?', options: ['Volleyball', 'Basketball', 'Tennis', 'Hockey'], correctOptionIndex: 1 },
   { id: 'q10', category: 'sports', difficulty: 'Hard', type: 'mcq', questionText: 'How many NBA championships did Michael Jordan win with the Chicago Bulls?', options: ['4', '5', '6', '7'], correctOptionIndex: 2 },
+  { id: 'q27', category: 'sports', difficulty: 'Hard', type: 'mcq', questionText: 'Which athlete has won the most Olympic medals?', options: ['Usain Bolt', 'Michael Phelps', 'Larisa Latynina', 'Paavo Nurmi'], correctOptionIndex: 1 },
 
   // Literature
   { id: 'q11', category: 'literature', difficulty: 'Easy', type: 'mcq', questionText: 'Who wrote "Romeo and Juliet"?', options: ['Charles Dickens', 'William Shakespeare', 'Jane Austen', 'Mark Twain'], correctOptionIndex: 1 },
+  { id: 'q28', category: 'literature', difficulty: 'Easy', type: 'mcq', questionText: 'Which book series is about a young wizard named Harry Potter?', options: ['The Lord of the Rings', 'The Chronicles of Narnia', 'Harry Potter', 'A Song of Ice and Fire'], correctOptionIndex: 2 },
   { id: 'q12', category: 'literature', difficulty: 'Medium', type: 'true-false', questionText: 'The book "1984" was written by George Orwell.', options: ['True', 'False'], correctOptionIndex: 0 },
+  { id: 'q29', category: 'literature', difficulty: 'Medium', type: 'mcq', questionText: 'In "The Hobbit", what kind of creature is Smaug?', options: ['Goblin', 'Dragon', 'Orc', 'Wizard'], correctOptionIndex: 1 },
+  { id: 'q30', category: 'literature', difficulty: 'Hard', type: 'mcq', questionText: 'Who wrote "To Kill a Mockingbird"?', options: ['Harper Lee', 'F. Scott Fitzgerald', 'Ernest Hemingway', 'John Steinbeck'], correctOptionIndex: 0 },
   
   // General Knowledge
   { id: 'q13', category: 'general', difficulty: 'Easy', type: 'mcq', questionText: 'What is the capital of Japan?', options: ['Beijing', 'Seoul', 'Tokyo', 'Bangkok'], correctOptionIndex: 2 },
+  { id: 'q31', category: 'general', difficulty: 'Easy', type: 'mcq', questionText: 'How many colors are in a rainbow?', options: ['5', '6', '7', '8'], correctOptionIndex: 2 },
   { id: 'q14', category: 'general', difficulty: 'Medium', type: 'mcq', questionText: 'Which is the largest ocean on Earth?', options: ['Atlantic', 'Indian', 'Arctic', 'Pacific'], correctOptionIndex: 3 },
+  { id: 'q32', category: 'general', difficulty: 'Medium', type: 'mcq', questionText: 'What is the hardest natural substance on Earth?', options: ['Gold', 'Iron', 'Diamond', 'Quartz'], correctOptionIndex: 2 },
+  { id: 'q33', category: 'general', difficulty: 'Hard', type: 'mcq', questionText: 'Which country is known as the Land of the Rising Sun?', options: ['China', 'Japan', 'South Korea', 'Thailand'], correctOptionIndex: 1 },
+
+  // Movies
+  { id: 'q34', category: 'movies', difficulty: 'Easy', type: 'mcq', questionText: 'What is the name of the toy cowboy in Toy Story?', options: ['Buzz Lightyear', 'Woody', 'Mr. Potato Head', 'Rex'], correctOptionIndex: 1 },
+  { id: 'q35', category: 'movies', difficulty: 'Easy', type: 'true-false', questionText: 'The movie "The Lion King" is set in Africa.', options: ['True', 'False'], correctOptionIndex: 0 },
+  { id: 'q36', category: 'movies', difficulty: 'Medium', type: 'mcq', questionText: 'Who directed the movie "Jurassic Park"?', options: ['George Lucas', 'James Cameron', 'Steven Spielberg', 'Christopher Nolan'], correctOptionIndex: 2 },
+  { id: 'q37', category: 'movies', difficulty: 'Medium', type: 'mcq', questionText: 'Which movie features the character Captain Jack Sparrow?', options: ['The Lord of the Rings', 'Star Wars', 'Pirates of the Caribbean', 'The Avengers'], correctOptionIndex: 2 },
+  { id: 'q38', category: 'movies', difficulty: 'Hard', type: 'mcq', questionText: 'Which film won the first Academy Award for Best Picture?', options: ['The Jazz Singer', 'Wings', 'Metropolis', 'Sunrise'], correctOptionIndex: 1 },
+  { id: 'q39', category: 'movies', difficulty: 'Hard', type: 'mcq', questionText: 'In "The Matrix", what color pill does Neo take?', options: ['Red', 'Blue', 'Green', 'Yellow'], correctOptionIndex: 0 }
 ];
 
 export const leaderboard: LeaderboardEntry[] = [

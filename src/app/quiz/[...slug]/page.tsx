@@ -4,6 +4,8 @@ import QuizClient from '../quiz-client';
 import { notFound } from 'next/navigation';
 import type { Question } from '@/lib/types';
 
+const QUESTIONS_PER_QUIZ = 15;
+
 function shuffle(array: any[]) {
   let currentIndex = array.length, randomIndex;
   while (currentIndex !== 0) {
@@ -43,7 +45,7 @@ export default function QuizPage({ params }: { params: { slug: string[] } }) {
     );
   }
 
-  const randomizedQuestions = shuffle(quizQuestions);
+  const randomizedQuestions = shuffle(quizQuestions).slice(0, QUESTIONS_PER_QUIZ);
 
   return (
     <MainLayout>
