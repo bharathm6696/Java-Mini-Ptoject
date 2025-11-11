@@ -5,6 +5,8 @@ import { categories } from '@/lib/data';
 import Link from 'next/link';
 
 export default function DashboardPage() {
+  const displayCategories = categories.filter(category => category.id !== 'kids');
+
   return (
     <MainLayout>
       <div className="flex flex-col gap-4">
@@ -13,7 +15,7 @@ export default function DashboardPage() {
       </div>
 
       <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3 mt-8">
-        {categories.map((category) => (
+        {displayCategories.map((category) => (
           <Card key={category.id} className="flex flex-col">
             <CardHeader className="flex flex-row items-center gap-4">
               <category.icon className="w-10 h-10 text-primary" />
