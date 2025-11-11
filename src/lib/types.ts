@@ -22,7 +22,7 @@ export type Question = {
   questionText: string;
   options: string[];
   correctOptionIndex: number;
-  difficulty: 'Easy' | 'Medium' | 'Hard';
+  difficulty: 'Kids' | 'Easy' | 'Medium' | 'Hard' | 'Adaptive';
   category: string;
   type: 'mcq' | 'true-false';
 };
@@ -34,7 +34,9 @@ export interface Quiz {
   totalQuestions: number;
   date: string;
   category: string;
-  difficulty: 'Easy' | 'Medium' | 'Hard';
+  difficulty: 'Kids' | 'Easy' | 'Medium' | 'Hard' | 'Adaptive';
+  questions: Question[];
+  answers: (number | null)[];
 }
 
 export interface LeaderboardEntry {

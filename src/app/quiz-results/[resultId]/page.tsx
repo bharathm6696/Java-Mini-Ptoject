@@ -5,9 +5,12 @@ import { MainLayout } from '@/components/main-layout';
 import { quizResults } from '@/lib/data';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle, CardFooter } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
-import { Trophy, CheckCircle, XCircle, RotateCw } from 'lucide-react';
+import { Trophy, CheckCircle, XCircle, RotateCw, CheckCircle2, AlertCircle } from 'lucide-react';
 import Link from 'next/link';
 import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, Legend } from 'recharts';
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
+import { Badge } from '@/components/ui/badge';
+import { cn } from '@/lib/utils';
 
 export default function QuizResultsPage() {
   const params = useParams();
@@ -38,7 +41,7 @@ export default function QuizResultsPage() {
   return (
     <MainLayout>
       <div className="flex flex-col items-center justify-center w-full">
-        <Card className="w-full max-w-2xl shadow-lg">
+        <Card className="w-full max-w-3xl shadow-lg">
           <CardHeader className="text-center items-center">
             <Trophy className="w-16 h-16 text-yellow-500" />
             <CardTitle className="text-3xl font-bold mt-2">Quiz Completed!</CardTitle>
@@ -73,6 +76,60 @@ export default function QuizResultsPage() {
                   <Bar dataKey="incorrect" stackId="a" fill="hsl(var(--destructive))" name="Incorrect" />
                 </BarChart>
               </ResponsiveContainer>
+            </div>
+             <div>
+                <h3 className="text-xl font-bold mb-4 text-center">Review Your Answers</h3>
+                <Accordion type="single" collapsible className="w-full">
+                {result.questions.map((question, index) => {
+                    const userAnswerIndex = result.answers[index];
+                    const isCorrect = userAnswerIndex === question.correctOptionIndex;
+                    const wasSkipped = userAnswerIndex === null;
+
+                    return (
+                    <AccordionItem value={`item-${index}`} key={question.id}>
+                        <AccordionTrigger>
+                        <div className="flex items-center gap-2">
+                            {isCorrect ? (
+                                <CheckCircle2 className="w-5 h-5 text-green-500" />
+                            ) : (
+                                <XCircle className="w-5 h-5 text-red-500" />
+                            )}
+                            <span className="text-left flex-1">{question.questionText}</span>
+                        </div>
+                        </AccordionTrigger>
+                        <AccordionContent>
+                        <div className="flex flex-col gap-2">
+                            {question.options.map((option, optIndex) => {
+                            const isUserAnswer = optIndex === userAnswerIndex;
+                            const isCorrectAnswer = optIndex === question.correctOptionIndex;
+                            return (
+                                <div
+                                key={optIndex}
+                                className={cn(
+                                    "p-3 rounded-md border text-sm",
+                                    isCorrectAnswer ? "bg-green-100 dark:bg-green-900/50 border-green-500" : "",
+                                    isUserAnswer && !isCorrectAnswer ? "bg-red-100 dark:bg-red-900/50 border-red-500" : ""
+                                )}
+                                >
+                                <span className="font-bold">{String.fromCharCode(65 + optIndex)}: </span>
+                                {option}
+                                {isUserAnswer && !isCorrectAnswer && <Badge variant="destructive" className="ml-2">Your Answer</Badge>}
+                                {isCorrectAnswer && <Badge className="ml-2">Correct Answer</Badge>}
+                                </div>
+                            );
+                            })}
+                             {wasSkipped && (
+                                <div className="p-3 rounded-md border border-yellow-500 bg-yellow-100 dark:bg-yellow-900/50 flex items-center gap-2">
+                                     <AlertCircle className="w-5 h-5 text-yellow-600"/>
+                                     <span>You skipped this question. The correct answer was: {question.options[question.correctOptionIndex]}</span>
+                                </div>
+                            )}
+                        </div>
+                        </AccordionContent>
+                    </AccordionItem>
+                    );
+                })}
+                </Accordion>
             </div>
           </CardContent>
           <CardFooter className="flex flex-col sm:flex-row gap-2">

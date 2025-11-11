@@ -1,5 +1,5 @@
 import type { User, Category, Question, LeaderboardEntry, Quiz } from './types';
-import { Atom, BookOpen, Dribbble, Landmark, BrainCircuit, Film } from 'lucide-react';
+import { Atom, BookOpen, Dribbble, Landmark, BrainCircuit, Film, Smile } from 'lucide-react';
 
 export const users: User[] = [
   { id: '1', username: 'QuizMaster', email: 'admin@example.com', avatar: '1', totalScore: 1250, badges: ['Top Scorer', 'Science Whiz'], role: 'admin' },
@@ -15,9 +15,27 @@ export const categories: Category[] = [
   { id: 'literature', name: 'Literature', description: 'Classic books, famous authors, and literary terms.', icon: BookOpen },
   { id: 'general', name: 'General Knowledge', description: 'A mix of topics to challenge everyone.', icon: BrainCircuit },
   { id: 'movies', name: 'Movies', description: 'From blockbuster hits to indie gems.', icon: Film },
+  { id: 'kids', name: 'Kids', description: 'Fun and easy questions for the little ones.', icon: Smile },
 ];
 
 export const questions: Question[] = [
+  // Kids
+  { id: 'k1', category: 'kids', difficulty: 'Kids', type: 'mcq', questionText: 'What color is a banana?', options: ['Red', 'Yellow', 'Blue', 'Green'], correctOptionIndex: 1 },
+  { id: 'k2', category: 'kids', difficulty: 'Kids', type: 'mcq', questionText: 'How many legs does a spider have?', options: ['4', '6', '8', '10'], correctOptionIndex: 2 },
+  { id: 'k3', category: 'kids', difficulty: 'Kids', type: 'true-false', questionText: 'A cow says "Moo".', options: ['True', 'False'], correctOptionIndex: 0 },
+  { id: 'k4', category: 'kids', difficulty: 'Kids', type: 'mcq', questionText: 'Which animal is known as the king of the jungle?', options: ['Tiger', 'Elephant', 'Lion', 'Giraffe'], correctOptionIndex: 2 },
+  { id: 'k5', category: 'kids', difficulty: 'Kids', type: 'mcq', questionText: 'What shape is a ball?', options: ['Square', 'Circle', 'Triangle', 'Star'], correctOptionIndex: 1 },
+  { id: 'k6', category: 'kids', difficulty: 'Kids', type: 'true-false', questionText: 'Ice is hot.', options: ['True', 'False'], correctOptionIndex: 1 },
+  { id: 'k7', category: 'kids', difficulty: 'Kids', type: 'mcq', questionText: 'Which of these is a fruit?', options: ['Carrot', 'Broccoli', 'Apple', 'Potato'], correctOptionIndex: 2 },
+  { id: 'k8', category: 'kids', difficulty: 'Kids', type: 'mcq', questionText: 'What do you use to write on a blackboard?', options: ['Pen', 'Pencil', 'Chalk', 'Crayon'], correctOptionIndex: 2 },
+  { id: 'k9', category: 'kids', difficulty: 'Kids', type: 'true-false', questionText: 'Fish can fly.', options: ['True', 'False'], correctOptionIndex: 1 },
+  { id: 'k10', category: 'kids', difficulty: 'Kids', type: 'mcq', questionText: 'How many days are in a week?', options: ['5', '6', '7', '8'], correctOptionIndex: 2 },
+  { id: 'k11', category: 'kids', difficulty: 'Kids', type: 'mcq', questionText: 'What is the color of the sun?', options: ['Blue', 'Green', 'Yellow', 'Red'], correctOptionIndex: 2 },
+  { id: 'k12', category: 'kids', difficulty: 'Kids', type: 'mcq', questionText: 'Which animal barks?', options: ['Cat', 'Dog', 'Bird', 'Fish'], correctOptionIndex: 1 },
+  { id: 'k13', category: 'kids', difficulty: 'Kids', type: 'true-false', questionText: 'We use our eyes to see.', options: ['True', 'False'], correctOptionIndex: 0 },
+  { id: 'k14', category: 'kids', difficulty: 'Kids', type: 'mcq', questionText: 'Which of these is a number?', options: ['A', 'B', '3', 'D'], correctOptionIndex: 2 },
+  { id: 'k15', category: 'kids', difficulty: 'Kids', type: 'mcq', questionText: 'What do bees make?', options: ['Milk', 'Honey', 'Juice', 'Water'], correctOptionIndex: 1 },
+  
   // Science - Easy
   { id: 'q1', category: 'science', difficulty: 'Easy', type: 'mcq', questionText: 'What is the chemical symbol for water?', options: ['O2', 'H2O', 'CO2', 'NaCl'], correctOptionIndex: 1 },
   { id: 'q2', category: 'science', difficulty: 'Easy', type: 'true-false', questionText: 'The Earth is flat.', options: ['True', 'False'], correctOptionIndex: 1 },
@@ -155,7 +173,7 @@ export const leaderboard: LeaderboardEntry[] = [
 ];
 
 export const quizResults: Quiz[] = [
-    {id: 'r1', userId: '2', score: 80, totalQuestions: 10, date: '2023-10-26T10:00:00Z', category: 'Science', difficulty: 'Easy'},
-    {id: 'r2', userId: '2', score: 60, totalQuestions: 10, date: '2023-10-25T14:30:00Z', category: 'History', difficulty: 'Medium'},
-    {id: 'r3', userId: '3', score: 90, totalQuestions: 10, date: '2023-10-26T11:00:00Z', category: 'Science', difficulty: 'Hard'},
+    {id: 'r1', userId: '2', score: 4, totalQuestions: 5, date: '2023-10-26T10:00:00Z', category: 'Science', difficulty: 'Easy', questions: [], answers: []},
+    {id: 'r2', userId: '2', score: 3, totalQuestions: 5, date: '2023-10-25T14:30:00Z', category: 'History', difficulty: 'Medium', questions: [], answers: []},
+    {id: 'r3', userId: '3', score: 5, totalQuestions: 5, date: '2023-10-26T11:00:00Z', category: 'Science', difficulty: 'Hard', questions: [], answers: []},
 ];

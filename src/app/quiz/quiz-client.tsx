@@ -16,13 +16,14 @@ const TIME_PER_QUESTION = 30; // seconds
 interface QuizClientProps {
   questions: Question[];
   categoryName: string;
-  difficulty: 'Easy' | 'Medium' | 'Hard';
+  difficulty: 'Kids' | 'Easy' | 'Medium' | 'Hard' | 'Adaptive';
 }
 
 export default function QuizClient({ questions, categoryName, difficulty }: QuizClientProps) {
   const router = useRouter();
   const [currentQuestionIndex, setCurrentQuestionIndex] = useState(0);
   const [score, setScore] = useState(0);
+  const [answers, setAnswers] = useState<(number | null)[]>([]);
   const [timeLeft, setTimeLeft] = useState(TIME_PER_QUESTION);
   const [selectedOption, setSelectedOption] = useState<number | null>(null);
   const [isAnswered, setIsAnswered] = useState(false);
@@ -44,15 +45,23 @@ export default function QuizClient({ questions, categoryName, difficulty }: Quiz
   useEffect(() => {
     if (quizFinished) {
       const resultId = `res${Date.now()}`;
-      // In a real app, you would save this to the database and get a real ID.
+      const correctAnswersCount = answers.reduce((count, answer, index) => {
+        if (answer !== null && answer === questions[index].correctOptionIndex) {
+          return count + 1;
+        }
+        return count;
+      }, 0);
+
       quizResults.push({
         id: resultId,
-        userId: 'temp-user', // replace with actual user ID
-        score: score,
+        userId: 'temp-user',
+        score: correctAnswersCount,
         totalQuestions: questions.length,
         date: new Date().toISOString(),
         category: categoryName,
-        difficulty: difficulty
+        difficulty: difficulty,
+        questions: questions,
+        answers: answers,
       });
       router.push(`/quiz-results/${resultId}`);
       return;
@@ -61,6 +70,7 @@ export default function QuizClient({ questions, categoryName, difficulty }: Quiz
     if (isAnswered) return;
 
     if (timeLeft === 0) {
+      setAnswers(prev => [...prev, null]);
       handleNextQuestion();
       return;
     }
@@ -70,16 +80,16 @@ export default function QuizClient({ questions, categoryName, difficulty }: Quiz
     }, 1000);
 
     return () => clearInterval(timer);
-  }, [timeLeft, isAnswered, quizFinished, handleNextQuestion, router, score, questions.length, categoryName, difficulty]);
+  }, [timeLeft, isAnswered, quizFinished, handleNextQuestion, router, score, questions.length, categoryName, difficulty, answers, questions]);
 
   const handleAnswer = (optionIndex: number) => {
     if (isAnswered) return;
     setIsAnswered(true);
     setSelectedOption(optionIndex);
+    setAnswers(prev => [...prev, optionIndex]);
 
     if (optionIndex === currentQuestion.correctOptionIndex) {
-      // Bonus points for quick response
-      const points = 1 + Math.floor(timeLeft / 10);
+      const points = 1;
       setScore((prev) => prev + points);
     }
 
