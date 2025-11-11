@@ -48,9 +48,8 @@ export default function QuizClient({ questions, categoryName, difficulty }: Quiz
       quizResults.push({
         id: resultId,
         userId: 'temp-user', // replace with actual user ID
-        score: Math.round((score / questions.length) * 100),
+        score: score,
         totalQuestions: questions.length,
-        tribulations: score,
         date: new Date().toISOString(),
         category: categoryName,
         difficulty: difficulty

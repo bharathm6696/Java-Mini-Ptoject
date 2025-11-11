@@ -28,11 +28,11 @@ export default function QuizResultsPage() {
     );
   }
 
-  const scorePercentage = Math.round((result.tribulations / result.totalQuestions) * 100);
-  const incorrectAnswers = result.totalQuestions - result.tribulations;
+  const scorePercentage = Math.round((result.score / result.totalQuestions) * 100);
+  const incorrectAnswers = result.totalQuestions - result.score;
 
   const chartData = [
-    { name: 'Stats', correct: result.tribulations, incorrect: incorrectAnswers },
+    { name: 'Stats', correct: result.score, incorrect: incorrectAnswers },
   ];
 
   return (
@@ -52,7 +52,7 @@ export default function QuizResultsPage() {
             <div className="grid grid-cols-2 gap-4 text-center">
               <div className="p-4 bg-green-100 dark:bg-green-900/50 rounded-lg">
                 <CheckCircle className="w-8 h-8 mx-auto text-green-600 dark:text-green-400" />
-                <p className="text-2xl font-bold mt-2">{result.tribulations}</p>
+                <p className="text-2xl font-bold mt-2">{result.score}</p>
                 <p className="text-sm text-muted-foreground">Correct</p>
               </div>
               <div className="p-4 bg-red-100 dark:bg-red-900/50 rounded-lg">

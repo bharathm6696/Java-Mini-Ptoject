@@ -4,7 +4,7 @@ import QuizClient from '../quiz-client';
 import { notFound } from 'next/navigation';
 import type { Question } from '@/lib/types';
 
-const QUESTIONS_PER_QUIZ = 15;
+const QUESTIONS_PER_QUIZ = 5;
 
 function shuffle(array: any[]) {
   let currentIndex = array.length, randomIndex;

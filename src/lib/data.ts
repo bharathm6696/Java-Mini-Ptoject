@@ -27,6 +27,11 @@ export const questions: Question[] = [
   { id: 'q40', category: 'science', difficulty: 'Easy', type: 'mcq', questionText: 'What do bees produce?', options: ['Milk', 'Honey', 'Silk', 'Wool'], correctOptionIndex: 1 },
   { id: 'q41', category: 'science', difficulty: 'Easy', type: 'true-false', questionText: 'A snail is a mammal.', options: ['True', 'False'], correctOptionIndex: 1 },
   { id: 'q42', category: 'science', difficulty: 'Easy', type: 'mcq', questionText: 'How many hearts does an octopus have?', options: ['1', '2', '3', '4'], correctOptionIndex: 2 },
+  { id: 'q65', category: 'science', difficulty: 'Easy', type: 'mcq', questionText: 'What part of the plant conducts photosynthesis?', options: ['Stem', 'Root', 'Leaf', 'Flower'], correctOptionIndex: 2 },
+  { id: 'q66', category: 'science', difficulty: 'Easy', type: 'true-false', questionText: 'Sound travels faster in water than in air.', options: ['True', 'False'], correctOptionIndex: 0 },
+  { id: 'q67', category: 'science', difficulty: 'Easy', type: 'mcq', questionText: 'Which is the largest mammal?', options: ['Elephant', 'Blue Whale', 'Giraffe', 'Great White Shark'], correctOptionIndex: 1 },
+  { id: 'q68', category: 'science', difficulty: 'Easy', type: 'mcq', questionText: 'What gas do plants absorb from the atmosphere?', options: ['Oxygen', 'Nitrogen', 'Carbon Dioxide', 'Hydrogen'], correctOptionIndex: 2 },
+  { id: 'q69', category: 'science', difficulty: 'Easy', type: 'true-false', questionText: 'The human skeleton is made up of 206 bones.', options: ['True', 'False'], correctOptionIndex: 0 },
 
   // Science - Medium
   { id: 'q3', category: 'science', difficulty: 'Medium', type: 'mcq', questionText: 'Which planet is known as the Red Planet?', options: ['Earth', 'Mars', 'Jupiter', 'Venus'], correctOptionIndex: 1 },
@@ -34,6 +39,9 @@ export const questions: Question[] = [
   { id: 'q19', category: 'science', difficulty: 'Medium', type: 'true-false', questionText: 'Photosynthesis is the process plants use to make their food.', options: ['True', 'False'], correctOptionIndex: 0 },
   { id: 'q43', category: 'science', difficulty: 'Medium', type: 'mcq', questionText: 'What is the boiling point of water at sea level in Celsius?', options: ['90°C', '100°C', '110°C', '120°C'], correctOptionIndex: 1 },
   { id: 'q44', category: 'science', difficulty: 'Medium', type: 'mcq', questionText: 'Which element has the atomic number 1?', options: ['Helium', 'Oxygen', 'Hydrogen', 'Carbon'], correctOptionIndex: 2 },
+  { id: 'q70', category: 'science', difficulty: 'Medium', type: 'mcq', questionText: 'What is the hardest substance in the human body?', options: ['Bone', 'Tooth Enamel', 'Dentin', 'Femur'], correctOptionIndex: 1 },
+  { id: 'q71', category: 'science', difficulty: 'Medium', type: 'true-false', questionText: 'Light is composed of particles called photons.', options: ['True', 'False'], correctOptionIndex: 0 },
+  { id: 'q72', category: 'science', difficulty: 'Medium', type: 'mcq', questionText: 'What is the chemical formula for table salt?', options: ['NaCl', 'KCl', 'H2O', 'C6H12O6'], correctOptionIndex: 0 },
   
   // Science - Hard
   { id: 'q4', category: 'science', difficulty: 'Hard', type: 'mcq', questionText: 'What is the speed of light?', options: ['300,000 km/s', '150,000 km/s', '500,000 km/s', '1,000,000 km/s'], correctOptionIndex: 0 },
@@ -41,82 +49,102 @@ export const questions: Question[] = [
   { id: 'q21', category: 'science', difficulty: 'Hard', type: 'mcq', questionText: 'Who developed the theory of relativity?', options: ['Isaac Newton', 'Galileo Galilei', 'Albert Einstein', 'Stephen Hawking'], correctOptionIndex: 2 },
   { id: 'q45', category: 'science', difficulty: 'Hard', type: 'mcq', questionText: 'What is the most common element in the universe?', options: ['Oxygen', 'Carbon', 'Hydrogen', 'Helium'], correctOptionIndex: 2 },
   { id: 'q46', category: 'science', difficulty: 'Hard', type: 'mcq', questionText: 'What is the study of fungi called?', options: ['Botany', 'Mycology', 'Zoology', 'Virology'], correctOptionIndex: 1 },
+  { id: 'q73', category: 'science', difficulty: 'Hard', type: 'mcq', questionText: 'What is the name of the process where a solid turns directly into a gas?', options: ['Evaporation', 'Condensation', 'Sublimation', 'Deposition'], correctOptionIndex: 2 },
+  { id: 'q74', category: 'science', difficulty: 'Hard', type: 'true-false', questionText: 'The asteroid belt is located between Mars and Jupiter.', options: ['True', 'False'], correctOptionIndex: 0 },
 
   // History - Easy
   { id: 'q5', category: 'history', difficulty: 'Easy', type: 'mcq', questionText: 'Who was the first President of the United States?', options: ['Abraham Lincoln', 'Thomas Jefferson', 'George Washington', 'John Adams'], correctOptionIndex: 2 },
   { id: 'q22', category: 'history', difficulty: 'Easy', type: 'mcq', questionText: 'Which ancient civilization built the pyramids?', options: ['Greeks', 'Romans', 'Egyptians', 'Mayans'], correctOptionIndex: 2 },
   { id: 'q47', category: 'history', difficulty: 'Easy', type: 'true-false', questionText: 'The Great Wall of China is visible from the moon.', options: ['True', 'False'], correctOptionIndex: 1 },
   { id: 'q48', category: 'history', difficulty: 'Easy', type: 'mcq', questionText: 'Who was the famous queen of ancient Egypt known for her beauty?', options: ['Nefertiti', 'Hatshepsut', 'Cleopatra', 'Ankhesenamun'], correctOptionIndex: 2 },
+  { id: 'q75', category: 'history', difficulty: 'Easy', type: 'mcq', questionText: 'In which city would you find the Colosseum?', options: ['Athens', 'Rome', 'Alexandria', 'Constantinople'], correctOptionIndex: 1 },
+  { id: 'q76', category: 'history', difficulty: 'Easy', type: 'true-false', questionText: 'The first man to walk on the moon was Neil Armstrong.', options: ['True', 'False'], correctOptionIndex: 0 },
+  { id: 'q77', category: 'history', difficulty: 'Easy', type: 'mcq', questionText: 'Who invented the telephone?', options: ['Thomas Edison', 'Nikola Tesla', 'Alexander Graham Bell', 'Guglielmo Marconi'], correctOptionIndex: 2 },
 
   // History - Medium
   { id: 'q6', category: 'history', difficulty: 'Medium', type: 'true-false', questionText: 'The Titanic sank in 1912.', options: ['True', 'False'], correctOptionIndex: 0 },
   { id: 'q23', category: 'history', difficulty: 'Medium', type: 'mcq', questionText: 'Who discovered America in 1492?', options: ['Ferdinand Magellan', 'Christopher Columbus', 'Vasco da Gama', 'Marco Polo'], correctOptionIndex: 1 },
   { id: 'q49', category: 'history', difficulty: 'Medium', type: 'mcq', questionText: 'The Magna Carta was signed by which English king?', options: ['King Henry VIII', 'King John', 'King Richard the Lionheart', 'King Edward I'], correctOptionIndex: 1 },
   { id: 'q50', category: 'history', difficulty: 'Medium', type: 'mcq', questionText: 'The Hundred Years\' War was fought between which two countries?', options: ['England and France', 'Spain and Portugal', 'Rome and Carthage', 'Germany and Russia'], correctOptionIndex: 0 },
+  { id: 'q78', category: 'history', difficulty: 'Medium', type: 'mcq', questionText: 'Which empire was ruled by Genghis Khan?', options: ['Roman Empire', 'Ottoman Empire', 'Mongol Empire', 'British Empire'], correctOptionIndex: 2 },
+  { id: 'q79', category: 'history', difficulty: 'Medium', type: 'true-false', questionText: 'The American Civil War was fought in the 18th century.', options: ['True', 'False'], correctOptionIndex: 1 },
   
   // History - Hard
   { id: 'q7', category: 'history', difficulty: 'Hard', type: 'mcq', questionText: 'In which year did World War II end?', options: ['1943', '1944', '1945', '1946'], correctOptionIndex: 2 },
   { id: 'q24', category: 'history', difficulty: 'Hard', type: 'mcq', questionText: 'The Renaissance began in which country?', options: ['France', 'Spain', 'Italy', 'England'], correctOptionIndex: 2 },
   { id: 'q51', category: 'history', difficulty: 'Hard', type: 'mcq', questionText: 'Who was the first emperor of Rome?', options: ['Julius Caesar', 'Augustus', 'Nero', 'Constantine'], correctOptionIndex: 1 },
   { id: 'q52', category: 'history', difficulty: 'Hard', type: 'mcq', questionText: 'The Battle of Waterloo in 1815 marked the final defeat of which famous leader?', options: ['Genghis Khan', 'Alexander the Great', 'Napoleon Bonaparte', 'Attila the Hun'], correctOptionIndex: 2 },
+  { id: 'q80', category: 'history', difficulty: 'Hard', type: 'mcq', questionText: 'What was the name of the ship that brought the Pilgrims to America in 1620?', options: ['The Santa Maria', 'The Discovery', 'The Mayflower', 'The Susan Constant'], correctOptionIndex: 2 },
   
   // Sports - Easy
   { id: 'q8', category: 'sports', difficulty: 'Easy', type: 'true-false', questionText: 'A standard soccer ball has 32 panels.', options: ['True', 'False'], correctOptionIndex: 0 },
   { id: 'q25', category: 'sports', difficulty: 'Easy', type: 'mcq', questionText: 'How many players are on a basketball team on the court?', options: ['5', '6', '7', '11'], correctOptionIndex: 0 },
   { id: 'q53', category: 'sports', difficulty: 'Easy', type: 'mcq', questionText: 'What is the most popular sport in the world?', options: ['Basketball', 'Cricket', 'Soccer (Football)', 'Tennis'], correctOptionIndex: 2 },
+  { id: 'q81', category: 'sports', difficulty: 'Easy', type: 'mcq', questionText: 'Which sport is played at Wimbledon?', options: ['Golf', 'Tennis', 'Cricket', 'Rugby'], correctOptionIndex: 1 },
 
   // Sports - Medium
   { id: 'q9', category: 'sports', difficulty: 'Medium', type: 'mcq', questionText: 'Which country won the first ever FIFA World Cup in 1930?', options: ['Brazil', 'Argentina', 'Uruguay', 'Italy'], correctOptionIndex: 2 },
   { id: 'q26', category: 'sports', difficulty: 'Medium', type: 'mcq', questionText: 'In which sport would you perform a slam dunk?', options: ['Volleyball', 'Basketball', 'Tennis', 'Hockey'], correctOptionIndex: 1 },
   { id: 'q54', category: 'sports', difficulty: 'Medium', type: 'mcq', questionText: 'In tennis, what is a score of 40-40 called?', options: ['Advantage', 'Love', 'Match Point', 'Deuce'], correctOptionIndex: 3 },
+  { id: 'q82', category: 'sports', difficulty: 'Medium', type: 'mcq', questionText: 'The Super Bowl is the championship game of which sport?', options: ['Baseball', 'American Football', 'Basketball', 'Ice Hockey'], correctOptionIndex: 1 },
   
   // Sports - Hard
   { id: 'q10', category: 'sports', difficulty: 'Hard', type: 'mcq', questionText: 'How many NBA championships did Michael Jordan win with the Chicago Bulls?', options: ['4', '5', '6', '7'], correctOptionIndex: 2 },
   { id: 'q27', category: 'sports', difficulty: 'Hard', type: 'mcq', questionText: 'Which athlete has won the most Olympic medals?', options: ['Usain Bolt', 'Michael Phelps', 'Larisa Latynina', 'Paavo Nurmi'], correctOptionIndex: 1 },
   { id: 'q55', category: 'sports', difficulty: 'Hard', type: 'mcq', questionText: 'Which country has won the most FIFA World Cups?', options: ['Germany', 'Brazil', 'Italy', 'Argentina'], correctOptionIndex: 1 },
+  { id: 'q83', category: 'sports', difficulty: 'Hard', type: 'mcq', questionText: 'In boxing, what does "TKO" stand for?', options: ['Total Knock Out', 'Technical Knock Out', 'Time Keep Out', 'Throw in a KO'], correctOptionIndex: 1 },
   
   // Literature - Easy
   { id: 'q11', category: 'literature', difficulty: 'Easy', type: 'mcq', questionText: 'Who wrote "Romeo and Juliet"?', options: ['Charles Dickens', 'William Shakespeare', 'Jane Austen', 'Mark Twain'], correctOptionIndex: 1 },
   { id: 'q28', category: 'literature', difficulty: 'Easy', type: 'mcq', questionText: 'Which book series is about a young wizard named Harry Potter?', options: ['The Lord of the Rings', 'The Chronicles of Narnia', 'Harry Potter', 'A Song of Ice and Fire'], correctOptionIndex: 2 },
   { id: 'q56', category: 'literature', difficulty: 'Easy', type: 'mcq', questionText: 'Who wrote "The Cat in the Hat"?', options: ['Roald Dahl', 'Dr. Seuss', 'A. A. Milne', 'Beatrix Potter'], correctOptionIndex: 1 },
+  { id: 'q84', category: 'literature', difficulty: 'Easy', type: 'mcq', questionText: 'What is the name of the boy who lives in the jungle in "The Jungle Book"?', options: ['Tarzan', 'Simba', 'Mowgli', 'Aladdin'], correctOptionIndex: 2 },
 
   // Literature - Medium
   { id: 'q12', category: 'literature', difficulty: 'Medium', type: 'true-false', questionText: 'The book "1984" was written by George Orwell.', options: ['True', 'False'], correctOptionIndex: 0 },
   { id: 'q29', category: 'literature', difficulty: 'Medium', type: 'mcq', questionText: 'In "The Hobbit", what kind of creature is Smaug?', options: ['Goblin', 'Dragon', 'Orc', 'Wizard'], correctOptionIndex: 1 },
   { id: 'q57', category: 'literature', difficulty: 'Medium', type: 'mcq', questionText: 'In Jane Austen\'s "Pride and Prejudice", what is the name of the main male character?', options: ['Mr. Bingley', 'Mr. Wickham', 'Mr. Collins', 'Mr. Darcy'], correctOptionIndex: 3 },
+  { id: 'q85', category: 'literature', difficulty: 'Medium', type: 'mcq', questionText: 'Who is the author of the "A Song of Ice and Fire" series, which was adapted into the TV show "Game of Thrones"?', options: ['J.R.R. Tolkien', 'J.K. Rowling', 'George R.R. Martin', 'Stephen King'], correctOptionIndex: 2 },
   
   // Literature - Hard
   { id: 'q30', category: 'literature', difficulty: 'Hard', type: 'mcq', questionText: 'Who wrote "To Kill a Mockingbird"?', options: ['Harper Lee', 'F. Scott Fitzgerald', 'Ernest Hemingway', 'John Steinbeck'], correctOptionIndex: 0 },
   { id: 'q58', category: 'literature', difficulty: 'Hard', type: 'mcq', questionText: 'What is the first line of Herman Melville\'s "Moby Dick"?', options: ['It was the best of times, it was the worst of times.', 'Call me Ishmael.', 'It is a truth universally acknowledged...', 'In a hole in the ground there lived a hobbit.'], correctOptionIndex: 1 },
+  { id: 'q86', category: 'literature', difficulty: 'Hard', type: 'mcq', questionText: 'In Fyodor Dostoevsky\'s "Crime and Punishment", what is the name of the protagonist?', options: ['Alexei Vronsky', 'Pierre Bezukhov', 'Rodion Raskolnikov', 'Dmitri Karamazov'], correctOptionIndex: 2 },
 
   // General Knowledge - Easy
   { id: 'q13', category: 'general', difficulty: 'Easy', type: 'mcq', questionText: 'What is the capital of Japan?', options: ['Beijing', 'Seoul', 'Tokyo', 'Bangkok'], correctOptionIndex: 2 },
   { id: 'q31', category: 'general', difficulty: 'Easy', type: 'mcq', questionText: 'How many colors are in a rainbow?', options: ['5', '6', '7', '8'], correctOptionIndex: 2 },
   { id: 'q59', category: 'general', difficulty: 'Easy', type: 'mcq', questionText: 'What is the capital of France?', options: ['London', 'Berlin', 'Madrid', 'Paris'], correctOptionIndex: 3 },
+  { id: 'q87', category: 'general', difficulty: 'Easy', type: 'mcq', questionText: 'Which animal is known as the "King of the Jungle"?', options: ['Tiger', 'Lion', 'Elephant', 'Bear'], correctOptionIndex: 1 },
   
   // General Knowledge - Medium
   { id: 'q14', category: 'general', difficulty: 'Medium', type: 'mcq', questionText: 'Which is the largest ocean on Earth?', options: ['Atlantic', 'Indian', 'Arctic', 'Pacific'], correctOptionIndex: 3 },
   { id: 'q32', category: 'general', difficulty: 'Medium', type: 'mcq', questionText: 'What is the hardest natural substance on Earth?', options: ['Gold', 'Iron', 'Diamond', 'Quartz'], correctOptionIndex: 2 },
   { id: 'q60', category: 'general', difficulty: 'Medium', type: 'mcq', questionText: 'How many continents are there?', options: ['5', '6', '7', '8'], correctOptionIndex: 2 },
+  { id: 'q88', category: 'general', difficulty: 'Medium', type: 'mcq', questionText: 'What is the currency of the United Kingdom?', options: ['Euro', 'Dollar', 'Pound Sterling', 'Yen'], correctOptionIndex: 2 },
   
   // General Knowledge - Hard
   { id: 'q33', category: 'general', difficulty: 'Hard', type: 'mcq', questionText: 'Which country is known as the Land of the Rising Sun?', options: ['China', 'Japan', 'South Korea', 'Thailand'], correctOptionIndex: 1 },
   { id: 'q61', category: 'general', difficulty: 'Hard', type: 'mcq', questionText: 'Which artist painted the Mona Lisa?', options: ['Vincent van Gogh', 'Pablo Picasso', 'Leonardo da Vinci', 'Michelangelo'], correctOptionIndex: 2 },
+  { id: 'q89', category: 'general', difficulty: 'Hard', type: 'mcq', questionText: 'What is the smallest country in the world?', options: ['Monaco', 'Nauru', 'Tuvalu', 'Vatican City'], correctOptionIndex: 3 },
 
   // Movies - Easy
   { id: 'q34', category: 'movies', difficulty: 'Easy', type: 'mcq', questionText: 'What is the name of the toy cowboy in Toy Story?', options: ['Buzz Lightyear', 'Woody', 'Mr. Potato Head', 'Rex'], correctOptionIndex: 1 },
   { id: 'q35', category: 'movies', difficulty: 'Easy', type: 'true-false', questionText: 'The movie "The Lion King" is set in Africa.', options: ['True', 'False'], correctOptionIndex: 0 },
   { id: 'q62', category: 'movies', difficulty: 'Easy', type: 'mcq', questionText: 'In the movie "Frozen", what is the name of the talking snowman?', options: ['Sven', 'Kristoff', 'Hans', 'Olaf'], correctOptionIndex: 3 },
+  { id: 'q90', category: 'movies', difficulty: 'Easy', type: 'mcq', questionText: 'Which movie features a giant shark named Bruce?', options: ['Jaws', 'The Meg', 'Deep Blue Sea', 'Finding Nemo'], correctOptionIndex: 3 },
   
   // Movies - Medium
   { id: 'q36', category: 'movies', difficulty: 'Medium', type: 'mcq', questionText: 'Who directed the movie "Jurassic Park"?', options: ['George Lucas', 'James Cameron', 'Steven Spielberg', 'Christopher Nolan'], correctOptionIndex: 2 },
   { id: 'q37', category: 'movies', difficulty: 'Medium', type: 'mcq', questionText: 'Which movie features the character Captain Jack Sparrow?', options: ['The Lord of the Rings', 'Star Wars', 'Pirates of the Caribbean', 'The Avengers'], correctOptionIndex: 2 },
   { id: 'q63', category: 'movies', difficulty: 'Medium', type: 'mcq', questionText: 'What is the name of the fictional African country in "Black Panther"?', options: ['Genovia', 'Wakanda', 'Zamunda', 'Elbonia'], correctOptionIndex: 1 },
+  { id: 'q91', category: 'movies', difficulty: 'Medium', type: 'mcq', questionText: 'Which film features the line, "Here\'s looking at you, kid."?', options: ['Gone with the Wind', 'Citizen Kane', 'Casablanca', 'The Maltese Falcon'], correctOptionIndex: 2 },
   
   // Movies - Hard
   { id: 'q38', category: 'movies', difficulty: 'Hard', type: 'mcq', questionText: 'Which film won the first Academy Award for Best Picture?', options: ['The Jazz Singer', 'Wings', 'Metropolis', 'Sunrise'], correctOptionIndex: 1 },
   { id: 'q39', category: 'movies', difficulty: 'Hard', type: 'mcq', questionText: 'In "The Matrix", what color pill does Neo take?', options: ['Red', 'Blue', 'Green', 'Yellow'], correctOptionIndex: 0 },
-  { id: 'q64', category: 'movies', difficulty: 'Hard', type: 'mcq', questionText: 'Who directed the "The Lord of the Rings" trilogy?', options: ['George Lucas', 'James Cameron', 'Peter Jackson', 'Christopher Nolan'], correctOptionIndex: 2 }
+  { id: 'q64', category: 'movies', difficulty: 'Hard', type: 'mcq', questionText: 'Who directed the "The Lord of the Rings" trilogy?', options: ['George Lucas', 'James Cameron', 'Peter Jackson', 'Christopher Nolan'], correctOptionIndex: 2 },
+  { id: 'q92', category: 'movies', difficulty: 'Hard', type: 'mcq', questionText: 'In "Pulp Fiction", what is in the mysterious briefcase?', options: ['Diamonds', 'Gold', 'The soul of Marsellus Wallace', 'It is never revealed'], correctOptionIndex: 3 }
 ];
 
 export const leaderboard: LeaderboardEntry[] = [
@@ -127,7 +155,7 @@ export const leaderboard: LeaderboardEntry[] = [
 ];
 
 export const quizResults: Quiz[] = [
-    {id: 'r1', userId: '2', score: 80, totalQuestions: 10, tribulations: 8, date: '2023-10-26T10:00:00Z', category: 'Science', difficulty: 'Easy'},
-    {id: 'r2', userId: '2', score: 60, totalQuestions: 10, tribulations: 6, date: '2023-10-25T14:30:00Z', category: 'History', difficulty: 'Medium'},
-    {id: 'r3', userId: '3', score: 90, totalQuestions: 10, tribulations: 9, date: '2023-10-26T11:00:00Z', category: 'Science', difficulty: 'Hard'},
+    {id: 'r1', userId: '2', score: 80, totalQuestions: 10, date: '2023-10-26T10:00:00Z', category: 'Science', difficulty: 'Easy'},
+    {id: 'r2', userId: '2', score: 60, totalQuestions: 10, date: '2023-10-25T14:30:00Z', category: 'History', difficulty: 'Medium'},
+    {id: 'r3', userId: '3', score: 90, totalQuestions: 10, date: '2023-10-26T11:00:00Z', category: 'Science', difficulty: 'Hard'},
 ];

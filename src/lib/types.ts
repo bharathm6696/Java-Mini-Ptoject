@@ -32,7 +32,6 @@ export interface Quiz {
   userId: string;
   score: number;
   totalQuestions: number;
- tribulations: number;
   date: string;
   category: string;
   difficulty: 'Easy' | 'Medium' | 'Hard';
