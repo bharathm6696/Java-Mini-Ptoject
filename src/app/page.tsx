@@ -6,6 +6,7 @@ import * as z from 'zod';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { Gamepad2 } from 'lucide-react';
+import React, { useEffect } from 'react';
 
 import { Button } from '@/components/ui/button';
 import {
@@ -20,7 +21,8 @@ import { Input } from '@/components/ui/input';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { useAuth } from '@/hooks/use-auth';
 import { useToast } from '@/hooks/use-toast';
-import { useEffect } from 'react';
+import { Checkbox } from '@/components/ui/checkbox';
+import { Label } from '@/components/ui/label';
 
 const formSchema = z.object({
   email: z.string().email({
@@ -29,6 +31,7 @@ const formSchema = z.object({
   password: z.string().min(6, {
     message: 'Password must be at least 6 characters.',
   }),
+  rememberMe: z.boolean().default(false),
 });
 
 export default function LoginPage() {
@@ -41,16 +44,31 @@ export default function LoginPage() {
     defaultValues: {
       email: '',
       password: '',
+      rememberMe: false,
     },
   });
-  
+
   useEffect(() => {
     if (isAuthenticated) {
       router.push('/dashboard');
     }
   }, [isAuthenticated, router]);
+  
+  useEffect(() => {
+    const rememberedEmail = localStorage.getItem('remembered-email');
+    if (rememberedEmail) {
+      form.setValue('email', rememberedEmail);
+      form.setValue('rememberMe', true);
+    }
+  }, [form]);
 
   async function onSubmit(values: z.infer<typeof formSchema>) {
+    if (values.rememberMe) {
+      localStorage.setItem('remembered-email', values.email);
+    } else {
+      localStorage.removeItem('remembered-email');
+    }
+
     const success = await login(values.email, values.password);
     if (success) {
       toast({
@@ -108,8 +126,24 @@ export default function LoginPage() {
                 )}
               />
               <div className="flex items-center justify-between text-sm">
-                {/* "Remember Me" and "Forgot Password" can be implemented here */}
-                <div/>
+                <FormField
+                  control={form.control}
+                  name="rememberMe"
+                  render={({ field }) => (
+                    <FormItem className="flex items-center space-x-2 space-y-0">
+                      <FormControl>
+                        <Checkbox
+                          id="rememberMe"
+                          checked={field.value}
+                          onCheckedChange={field.onChange}
+                        />
+                      </FormControl>
+                      <Label htmlFor="rememberMe" className="font-normal cursor-pointer">
+                        Remember me
+                      </Label>
+                    </FormItem>
+                  )}
+                />
                 <Link href="#" className="font-medium text-primary hover:underline">
                   Forgot password?
                 </Link>
