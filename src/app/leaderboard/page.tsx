@@ -32,7 +32,7 @@ export default function LeaderboardPage() {
                     <div className="flex justify-center">
                       {entry.rank === 1 && <Trophy className="w-6 h-6 text-yellow-500" />}
                       {entry.rank === 2 && <Trophy className="w-6 h-6 text-gray-400" />}
-                      {entryrank === 3 && <Trophy className="w-6 h-6 text-yellow-700" />}
+                      {entry.rank === 3 && <Trophy className="w-6 h-6 text-yellow-700" />}
                       {entry.rank > 3 && <span className="text-lg">{entry.rank}</span>}
                     </div>
                   </TableCell>
